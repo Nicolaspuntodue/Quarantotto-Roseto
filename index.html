@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarantotto · Pizza, Fusion, Armonia · Roseto degli Abruzzi</title>
+<meta name="description" content="Quarantotto, l'ennesimo modo di vivere la pizza. Tonda contemporanea, pizza in pala, padellini e antipastini fusion. Via Nazionale 106, Roseto degli Abruzzi. Prenota online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader"><span class="loader-num" id="loaderNum" data-n="48">48</span><span class="loader-bar"><i id="loaderBar"></i></span><span class="loader-label">accendiamo il forno</span></div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">48<span>quarantotto</span></a>
+  <nav>
+    <a href="#menu">Menù</a>
+    <a href="#impasti">Impasti</a>
+    <a href="#fusion">Fusion</a>
+    <a href="#prenota" class="btn btn-small">Prenota</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero-bg"><img src="img/p4.jpg" alt="Pizza di Quarantotto con datterini gialli, stracciatella e basilico"></div>
+    <p class="kicker">Roseto degli Abruzzi · dal 2024</p>
+    <h1 class="hero-title"><span class="ht-a">Quaranta</span><em class="ht-b">totto</em></h1>
+    <p class="hero-sub">L'ennesimo modo di vivere la pizza.</p>
+    <div class="hero-foot"><span>Pizza</span><span>Fusion</span><span>Armonia</span></div>
+    <div class="scroll-cue"><span></span>scorri</div>
+  </section>
+
+  <section class="manifesto" id="manifesto">
+    <div class="mani-photo"><img src="img/ig/crocchette.jpg" alt="Fonduta di Grana versata sulle crocchette di bietole" loading="lazy"></div>
+    <p class="big-text" data-words>Un forno, tre impasti e una cucina che guarda all'Abruzzo con un occhio al Giappone. Qui la pizza fa casino. Di gusto.</p>
+  </section>
+
+  <section class="impasti" id="impasti">
+    <div class="impasti-sticky">
+      <div class="imp-photos">
+        <figure class="imp-photo" data-i="0"><img src="img/ig/zucca.jpg" alt="Tonda contemporanea Zucca e Melograno"></figure>
+        <figure class="imp-photo" data-i="1"><img src="img/ig/fresh.jpg" alt="Pizza in pala Fresh"></figure>
+        <figure class="imp-photo" data-i="2"><img src="img/p2.jpg" alt="Padellino Ricordo di una pizzaiola"></figure>
+      </div>
+      <div class="impasto-panel" data-i="0">
+        <span class="num">01 / 03</span>
+        <h2>La tonda <em>contemporanea</em></h2>
+        <p>Cornicione alto e alveolato, lunga lievitazione. Da Provola e pepe a Taurus con tartare di Black Angus e vino cotto.</p>
+      </div>
+      <div class="impasto-panel" data-i="1">
+        <span class="num">02 / 03</span>
+        <h2>La pizza <em>in pala</em></h2>
+        <p>Croccante fuori, soffice dentro, da dividere. Giallo carbonara, Sughetta, Capricciosa in Abruzzo.</p>
+      </div>
+      <div class="impasto-panel" data-i="2">
+        <span class="num">03 / 03</span>
+        <h2>Il <em>padellino</em></h2>
+        <p>Base croccante in teglia e farciture d'autore: Porro star, Scampo alla pizzaiola, Essenza con lardo di Colonnata.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Pizza ✺ Fusion ✺ Armonia ✺ Gin tonic ✺ Cerasuolo ✺ Maiale nero d'Abruzzo ✺ Pecorino di Farindola ✺&nbsp;</span>
+      <span>Pizza ✺ Fusion ✺ Armonia ✺ Gin tonic ✺ Cerasuolo ✺ Maiale nero d'Abruzzo ✺ Pecorino di Farindola ✺&nbsp;</span>
+    </div>
+  </div>
+
+  <section class="fusion" id="fusion">
+    <div class="fusion-pin">
+      <div class="fusion-head">
+        <span class="kicker">Gli antipastini</span>
+        <h2>Per aprire<br><em>lo stomaco</em></h2>
+      </div>
+      <div class="fusion-track">
+        <figure class="card"><div class="card-img"><img src="img/p6.jpg" alt="I tacos a modo nostro" loading="lazy"></div><figcaption><b>I tacos a modo nostro</b><span>Pollo in agrodolce, porro fritto, mayo giappo · 8€</span></figcaption></figure>
+        <figure class="card"><div class="card-img"><img src="img/p7.jpg" alt="Katsu sando" loading="lazy"></div><figcaption><b>Katsu sando</b><span>Pan brioche, cotoletta in panko, teriyaki · 7€</span></figcaption></figure>
+        <figure class="card"><div class="card-img"><img src="img/p8.jpg" alt="Crocchette di patate" loading="lazy"></div><figcaption><b>Crocchetta di patate</b><span>Ripiena di provola, mayo al melograno · 6€</span></figcaption></figure>
+        <figure class="card"><div class="card-img"><img src="img/p9.jpg" alt="Gyoza alla parmigiana" loading="lazy"></div><figcaption><b>Gyoza alla parmigiana</b><span>Melanzane e Parmigiano 40 mesi · 8€</span></figcaption></figure>
+        <figure class="card"><div class="card-img"><img src="img/ig/bao.jpg" alt="Bao all'amatriciana con mazzancolla in tempura" loading="lazy"></div><figcaption><b>Bao all'amatriciana</b><span>Mazzancolla in tempura, cacio e pepe, guanciale · 5€</span></figcaption></figure>
+        <figure class="card"><div class="card-img"><img src="img/ig/crocchette.jpg" alt="Crocchette di bietole con fonduta di Grana" loading="lazy"></div><figcaption><b>Crocchette di bietole</b><span>Con fonduta di Grana Padano versata al tavolo · 7€</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack">
+    <div class="stack-img s1"><img src="img/ig/signora.jpg" alt="La Signora: bresaola, rucola e noci" loading="lazy"></div>
+    <div class="stack-img s2"><img src="img/ig/fresh.jpg" alt="Pizza in pala Fresh con stracciatella e datterini confit" loading="lazy"></div>
+    <div class="stack-img s3"><img src="img/ig/pala-olive.jpg" alt="Pizza in pala condivisa a tavola" loading="lazy"></div>
+    <div class="stack-copy">
+      <span class="kicker">Materia prima</span>
+      <h2>Abruzzo <em>dentro</em></h2>
+      <p>Maiale nero d'Abruzzo, ventricina teramana, Pecorino Gregorio Rotolo, scrucchiata. Una carta vini con oltre novanta etichette e gin da tutto il mondo.</p>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="menu-head">
+      <span class="kicker">Il menù</span>
+      <h2>Scegli il tuo <em>impasto</em></h2>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="menu-list" id="menuList" role="tabpanel"></div>
+    <p class="menu-note">Opzioni vegetariane e mozzarella vegetale disponibili. Menù da 22€ a persona per gruppi e aziende.</p>
+  </section>
+
+  <section class="proof">
+    <div class="score"><span class="score-num" data-count="9.5" data-dec="1">0</span><span class="score-of">/10</span></div>
+    <p>su <b data-count="858">0</b> recensioni TheFork</p>
+    <blockquote>"Location bellissima, intima e accogliente. Tre tipologie di pizza tra cui scegliere, una migliore dell'altra."</blockquote>
+  </section>
+
+  <section class="book" id="prenota">
+    <div class="book-copy">
+      <span class="kicker">Prenota</span>
+      <h2>Il tuo tavolo<br><em>ti aspetta</em></h2>
+      <ul class="info">
+        <li><b>Dove</b>Via Nazionale 106, Roseto degli Abruzzi (TE)</li>
+        <li><b>Quando</b>A cena, dalle 18:00 alle 23:00</li>
+        <li><b>Telefono</b><a href="tel:+393717982666">371 798 2666</a></li>
+        <li><b>Plus</b>Locale totalmente climatizzato</li>
+      </ul>
+    </div>
+    <form class="book-form" id="bookForm" novalidate>
+      <div class="field"><label for="bName">Nome</label><input id="bName" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="bPhone">Telefono</label><input id="bPhone" name="phone" type="tel" required autocomplete="tel" pattern="[0-9 +]{6,}"></div>
+      <div class="row">
+        <div class="field"><label for="bDate">Data</label><input id="bDate" name="date" type="date" required></div>
+        <div class="field"><label for="bTime">Orario</label><select id="bTime" name="time" required></select></div>
+      </div>
+      <div class="field">
+        <span class="label">Persone</span>
+        <div class="people" id="people">
+          <button type="button" data-step="-1" aria-label="Meno persone">−</button>
+          <output id="peopleOut">2</output>
+          <button type="button" data-step="1" aria-label="Più persone">+</button>
+        </div>
+      </div>
+      <div class="field"><label for="bNotes">Note (allergie, seggiolone, occasione)</label><textarea id="bNotes" name="notes" rows="2"></textarea></div>
+      <button class="btn btn-big" type="submit">Conferma la richiesta</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-big">48</div>
+  <div class="foot-cols">
+    <p>Quarantotto · Pizza, Fusion, Armonia<br>Via Nazionale 106, 64026 Roseto degli Abruzzi</p>
+    <p><a href="tel:+393717982666">371 798 2666</a><br><a href="https://www.instagram.com/quarantottorosetoo/" target="_blank" rel="noopener">Instagram @quarantottorosetoo</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
